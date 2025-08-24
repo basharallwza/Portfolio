@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bashar Allwza | Professional Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll progress bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Dark/Light mode toggle -->
+  <button id="mode-toggle" aria-label="Toggle dark or light mode" title="Toggle dark/light mode">🌙</button>
+
+  <!-- Navbar -->
+  <nav class="navbar" role="navigation" aria-label="Main Navigation">
+    <div class="container">
+      <a href="#hero">Home</a>
+      <a href="#work-experience">Work Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="hero" class="hero" role="banner">
+    <h1>Bashar Allwza</h1>
+    <p>
+      <span id="typed-roles" aria-live="polite" aria-atomic="true"></span>
+    </p>
+    <a href="#work-experience" class="button" aria-label="Explore Work Experience Section">Explore My Work</a>
+
+
+    <!-- Floating particles container -->
+    <canvas id="particles"></canvas>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Professional Summary -->
+    <section id="professional-summary" tabindex="-1" class="section">
+      <h2>About Me</h2>
+      <p>
+        Driven and results-oriented engineering professional with a strong foundation in software, automation, systems, and manufacturing engineering. Proven ability to deliver high-quality support services, solve complex engineering challenges, and drive process improvements. Seeking an opportunity to contribute technical expertise, problem-solving abilities, and strong interpersonal skills to a dynamic team and help achieve organizational goals.
+      </p>
+    </section>
+
+    <!-- Work Experience -->
+    <section id="work-experience" tabindex="-1" class="section">
+      <h2>Work Experience</h2>
+
+      <article class="job">
+        <h3>Software Engineer | Elevator Controls</h3>
+        <p><em>June 2022 – Present</em></p>
+        <ul>
+          <li>Develop automation tools to help engineering, reduce design time and improve system consistency and efficiency.</li>
+          <li>Develop an intuitive user interface for job data entry, streamlining the design process.</li>
+          <li>Engineering job configuration tools to auto-generate AutoCAD schematics, enhancing the engineering workflow.</li>
+          <li>Analyze current engineering workflows and identify inefficiencies that could be mitigated through automation.</li>
+          <li>Create and optimize a Bill of Materials (BOM) tool to calculate materials and automate BOM creation.</li>
+          <li>Collaborate with engineering teams to produce master AutoCAD prints, ensuring technical accuracy.</li>
+          <li>Spearhead software development, testing, debugging, and performance optimization for continuous system improvement.</li>
+          <li>Deploy and validate new software releases, ensuring functionality and bug resolution.</li>
+          <li>Develop and implement automation strategies to optimize engineering processes, reduce manual effort, and enhance system performance across teams.</li>
+          <li>Oversee the monitoring of automated systems to ensure proper functionality and optimal performance.</li>
+          <li>Analyze system data and key performance indicators to track the success of automation initiatives and identify areas for further improvement.</li>
+          <li>Ensure that automation solutions adhere to industry standards and regulatory requirements.</li>
+          <li>Oversee the documentation of automated processes, code, and workflows for future reference and auditing purposes.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <h3>Automation Engineering Manager | Pegatron Corporation / Apple</h3>
+        <p><em>Dec 2018 – Jun 2022</em></p>
+        <ul>
+          <li>Managed the New Product Introduction (NPI) process, ensuring timely customer approval and high-quality standards.</li>
+          <li>Lead a team of automation engineers, providing guidance, mentorship, and performance feedback.</li>
+          <li>Manage the planning, scheduling, and execution of automation projects, ensuring alignment with organizational goals and timelines.</li>
+          <li>Work closely with other engineering managers, product managers, and business leaders to understand requirements and provide solutions that align with business objectives.</li>
+          <li>Present automation project updates and results to senior leadership, offering insights on improvements.</li>
+          <li>Coordinate with cross-functional teams (software, hardware, quality, etc.) to ensure the successful integration of automation solutions.</li>
+          <li>Designed and modeled 3D parts for automated fixtures and production systems, optimizing efficiency.</li>
+          <li>Maintained and updated BOMs for multiple production lines, ensuring accuracy and material availability.</li>
+          <li>Developed Standard Operating Procedures (SOPs) and Manufacturing Procedures (MP) to standardize workflows.</li>
+          <li>Led equipment validation processes and executed IQ/OQ/PQ/PPQ protocols to ensure compliance.</li>
+          <li>Applied Design of Experiments (DOE) techniques to optimize manufacturing processes, reducing defects and improving throughput.</li>
+          <li>Programmed and integrated microcontrollers, PLCs, and CNC machines for automated fixture development.</li>
+          <li>Managed software deployments and updates for automated systems, ensuring seamless production operations.</li>
+          <li>Troubleshot and repaired Automated X-ray Inspection (AXI) systems and coordinated vendor maintenance schedules.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <h3>Automation Engineer | Volt Workforce Solutions / Pegatron Corporation</h3>
+        <p><em>Dec 2015 – Dec 2018</em></p>
+        <ul>
+          <li>Led a team of technicians to assemble and maintain production lines, ensuring optimal system operation.</li>
+          <li>Developed troubleshooting procedures to resolve production equipment issues promptly.</li>
+          <li>Managed the setup and maintenance of automated conveyor systems, electrical tools, and production machinery.</li>
+          <li>Led troubleshooting and repair efforts for critical automated systems, minimizing downtime.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Education & Certification -->
+    <section id="education" tabindex="-1" class="section">
+      <h2>Education & Certification</h2>
+      <ul>
+        <li><strong>MS Software Engineering</strong> | California State University, Sacramento — May 2024</li>
+        <li><strong>Foundations of Project Management</strong> | Online Class, Coursera.com — Nov 2021</li>
+        <li><strong>Python Course</strong> | Online Class, Coursera.com — Jun 2020</li>
+        <li><strong>Introduction to Project Management</strong> | Online Class, Udemy.com — Jun 2018</li>
+        <li><strong>Website Design</strong> | Online Class, Udemy.com — Jun 2018</li>
+        <li><strong>BS Software Engineering</strong> | Imam Ja’afar Al-Sadiq University — Jun 2010</li>
+      </ul>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" tabindex="-1" class="section">
+      <h2>Technical Skills</h2>
+      <ul class="skill-list" aria-label="Technical Skills List">
+        <li>
+          AI & Machine Learning
+          <div class="skill-bar" aria-label="AI and Machine Learning skill level">
+            <div class="skill-progress" style="--skill-level: 90%;"></div>
+          </div>
+          <small>Proficient in scikit-learn, TensorFlow, Keras, PyTorch, CNNs, RNNs</small>
+        </li>
+        <li>
+          Programming Languages
+          <div class="skill-bar" aria-label="Programming languages skill level">
+            <div class="skill-progress" style="--skill-level: 95%;"></div>
+          </div>
+          <small>Python, C++, C#, JavaScript, VB, VB.NET, SQL, HTML, CSS, PHP</small>
+        </li>
+        <li>
+          Software Engineering
+          <div class="skill-bar" aria-label="Software engineering skill level">
+            <div class="skill-progress" style="--skill-level: 90%;"></div>
+          </div>
+          <small>OOP, testing, debugging, optimization, version control (Git/GitHub)</small>
+        </li>
+        <li>
+          Automation & Control Systems
+          <div class="skill-bar" aria-label="Automation and control systems skill level">
+            <div class="skill-progress" style="--skill-level: 85%;"></div>
+          </div>
+          <small>PLC programming, microcontroller integration, automated assembly systems</small>
+        </li>
+        <li>
+          System Design & Modeling
+          <div class="skill-bar" aria-label="System design and modeling skill level">
+            <div class="skill-progress" style="--skill-level: 90%;"></div>
+          </div>
+          <small>3D CAD design (AutoCAD, SolidWorks), electrical schematics, flowcharts, circuit design</small>
+        </li>
+        <li>
+          Manufacturing & Process Engineering
+          <div class="skill-bar" aria-label="Manufacturing and process engineering skill level">
+            <div class="skill-progress" style="--skill-level: 80%;"></div>
+          </div>
+          <small>DOE, root cause analysis, failure investigations, automated fixtures</small>
+        </li>
+        <li>
+          Operating Systems & Platforms
+          <div class="skill-bar" aria-label="Operating systems and platforms skill level">
+            <div class="skill-progress" style="--skill-level: 85%;"></div>
+          </div>
+          <small>Windows, macOS, Linux, mobile OS</small>
+        </li>
+        <li>
+          Project & Workflow Management
+          <div class="skill-bar" aria-label="Project and workflow management skill level">
+            <div class="skill-progress" style="--skill-level: 90%;"></div>
+          </div>
+          <small>Agile, Jira, task prioritization, documentation, SOP creation</small>
+        </li>
+        <li>
+          Compliance & Safety
+          <div class="skill-bar" aria-label="Compliance and safety skill level">
+            <div class="skill-progress" style="--skill-level: 95%;"></div>
+          </div>
+          <small>5S principles, OSHA compliance</small>
+        </li>
+        <li>
+          Communication & Collaboration
+          <div class="skill-bar" aria-label="Communication and collaboration skill level">
+            <div class="skill-progress" style="--skill-level: 95%;"></div>
+          </div>
+          <small>Customer-focused, teamwork-oriented, excellent written and verbal skills</small>
+        </li>
+        <li>
+          Problem Solving & Troubleshooting
+          <div class="skill-bar" aria-label="Problem solving and troubleshooting skill level">
+            <div class="skill-progress" style="--skill-level: 90%;"></div>
+          </div>
+          <small>Analytical skills for system improvements and troubleshooting electro-mechanical systems</small>
+        </li>
+        <li>
+          Adaptability & Learning
+          <div class="skill-bar" aria-label="Adaptability and learning skill level">
+            <div class="skill-progress" style="--skill-level: 95%;"></div>
+          </div>
+          <small>Quick to learn new technologies, tools, and processes</small>
+        </li>
+      </ul>
+    </section>
+
+<!-- Contact Section -->
+<section id="contact" tabindex="-1" class="section">
+  <h2>Contact Me</h2>
+  <p>You can reach me directly at:</p>
+
+  <p><strong>Email:</strong> <a href="mailto:basharallwza@gmail.com" class="email-link">basharallwza@gmail.com</a></p>
+
+
+  <a href="mailto:basharallwza@gmail.com" class="contact-button" aria-label="Send me an email">
+    📬 Send Email
+  </a>
+
+  <!-- Download Resume button here -->
+  <a href="bashar-allwzay-resume.pdf" download class="contact-button">
+  📄 Download Resume
+ </a>
+
+</section>
+
+
+
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Bashar Allwza — All rights reserved
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Dark/light mode toggle
+    const toggleBtn = document.getElementById('mode-toggle');
+    toggleBtn.addEventListener('click', () => {
+      document.body.classList.toggle('light-mode');
+      toggleBtn.textContent = document.body.classList.contains('light-mode') ? '🌙' : '☀️';
+    });
+
+    // Typed roles effect
+    const roles = [
+      "Software Engineer",
+      "Automation Expert",
+      "Systems Innovator",
+      "Engineering Manager",
+      "Tech Enthusiast"
+    ];
+    const typedElement = document.getElementById('typed-roles');
+    let roleIndex = 0;
+    let charIndex = 0;
+    let typing = true;
+
+    function type() {
+      if (typing) {
+        if (charIndex < roles[roleIndex].length) {
+          typedElement.textContent += roles[roleIndex][charIndex];
+          charIndex++;
+          setTimeout(type, 120);
+        } else {
+          typing = false;
+          setTimeout(type, 1200);
+        }
+      } else {
+        if (charIndex > 0) {
+          typedElement.textContent = roles[roleIndex].substring(0, charIndex - 1);
+          charIndex--;
+          setTimeout(type, 50);
+        } else {
+          typing = true;
+          roleIndex = (roleIndex + 1) % roles.length;
+          setTimeout(type, 200);
+        }
+      }
+    }
+    type();
+
+    // Scroll progress bar
+    const progressBar = document.getElementById('scroll-progress');
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const scrollPercent = (scrollTop / docHeight) * 100;
+      progressBar.style.width = scrollPercent + '%';
+    });
+
+    // Animate sections on scroll (fade up)
+    const sections = document.querySelectorAll('.section');
+    function revealOnScroll() {
+      const triggerBottom = window.innerHeight * 0.85;
+      sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        if (sectionTop < triggerBottom) {
+          section.classList.add('visible');
+        }
+      });
+    }
+    window.addEventListener('scroll', revealOnScroll);
+    window.addEventListener('load', revealOnScroll);
+
+    // Skill bar fill animation on scroll
+    const skillProgresses = document.querySelectorAll('.skill-progress');
+    function animateSkills() {
+      skillProgresses.forEach(bar => {
+        const barTop = bar.getBoundingClientRect().top;
+        const windowHeight = window.innerHeight;
+        if (barTop < windowHeight * 0.9) {
+          bar.style.width = bar.style.getPropertyValue('--skill-level');
+        }
+      });
+    }
+    window.addEventListener('scroll', animateSkills);
+    window.addEventListener('load', animateSkills);
+
+    // Particle animation - lightweight, subtle effect
+    const canvas = document.getElementById('particles');
+    const ctx = canvas.getContext('2d');
+    let width, height;
+    let particlesArray = [];
+
+    class Particle {
+      constructor() {
+        this.x = Math.random() * width;
+        this.y = Math.random() * height;
+        this.size = Math.random() * 5 + 3;
+        this.speedX = (Math.random() - 0.5) * 0.3;
+        this.speedY = (Math.random() - 0.5) * 0.3;
+        this.opacity = Math.random() * 0.3 + 0.1;
+      }
+      update() {
+        this.x += this.speedX;
+        this.y += this.speedY;
+        if (this.x < 0 || this.x > width) this.speedX = -this.speedX;
+        if (this.y < 0 || this.y > height) this.speedY = -this.speedY;
+      }
+      draw() {
+        ctx.fillStyle = `rgba(76, 175, 80, ${this.opacity})`;
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    function initParticles() {
+      width = window.innerWidth;
+      height = window.innerHeight;
+      canvas.width = width;
+      canvas.height = height;
+      particlesArray = [];
+      for (let i = 0; i < 80; i++) {
+        particlesArray.push(new Particle());
+      }
+    }
+    function animateParticles() {
+      ctx.clearRect(0, 0, width, height);
+      particlesArray.forEach(p => {
+        p.update();
+        p.draw();
+      });
+      requestAnimationFrame(animateParticles);
+    }
+    window.addEventListener('resize', initParticles);
+    initParticles();
+    animateParticles();
+
+// Smooth scroll with offset for fixed navbar
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (e) {
+    e.preventDefault();
+
+    const targetId = this.getAttribute('href').substring(1);
+    const targetElement = document.getElementById(targetId);
+    const headerOffset = 20; // Adjust this value to match your navbar height
+    const elementPosition = targetElement.getBoundingClientRect().top;
+    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+    window.scrollTo({
+      top: offsetPosition,
+      behavior: "smooth"
+    });
+  });
+});
+
+  </script>
+</body>
+</html>
